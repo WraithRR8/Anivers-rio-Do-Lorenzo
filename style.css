@@ -1,0 +1,18 @@
+body {
+    font-family: 'Cascadia Code', 'Courier New', monospace;
+    color: rgb(190, 190, 190);
+    background-image: url("img/fundo-site.png");
+    background-size: cover;
+    background-position: unset;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+}
+
+p {
+    font-size: 20px;
+}
